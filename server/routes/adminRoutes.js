@@ -9,8 +9,8 @@ const  {authorizeAdmin}  = require('../middleware/authorizeAdmin');
 
 router.post('/create-staff', authenticateToken, authorizeAdmin, adminController.createStaff);
 router.get('/get-staff', authenticateToken, authorizeAdmin, adminController.getStaff);
-// router.put('/update-staff/:id', authenticateToken, authorizeAdmin, adminController.updateStaff);
-// router.delete('/delete-staff/:id', authenticateToken, authorizeAdmin, adminController.deleteStaff);
+router.put('/update-staff/:id', authenticateToken, authorizeAdmin, adminController.updateStaff);
+router.delete('/delete-staff/:id', authenticateToken, authorizeAdmin, adminController.deleteStaff);
 
 //class operations by admin
 
