@@ -11,14 +11,14 @@ app.use(express.urlencoded({extended : true}));
 
 // const studentRoutes = require("../routes/studentRoutes");
 // const staffRoutes = require("../routes/staffRoutes");
-// const adminRoutes = require("../routes/adminRoutes");
+const adminRoutes = require("./routes/adminRoutes");
 const authRoutes = require("./routes/authRoutes");
 
 require("./config/db");
 
 // app.use("/student",studentRoutes);
 // app.use("/staff",staffRoutes);
-// app.use("/admin",adminRoutes);
+app.use("/admin",adminRoutes);
 app.use("/auth",authRoutes);
 
 app.use(express.static(path.join(__dirname, "../client")));
