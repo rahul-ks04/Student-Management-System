@@ -14,15 +14,15 @@ router.delete('/delete-staff/:id', authenticateToken, authorizeAdmin, adminContr
 
 //class operations by admin
 
-// router.post('/create-class', authenticateToken, authorizeAdmin, adminController.createClass);
-// router.get('/get-classes', authenticateToken, authorizeAdmin, adminController.getClasses);
-// router.put('/update-class/:id', authenticateToken, authorizeAdmin, adminController.updateClass);
-// router.delete('/delete-class/:id', authenticateToken, authorizeAdmin, adminController.deleteClass);
+router.post('/create-class', authenticateToken, authorizeAdmin, adminController.createClass);
+router.get('/get-classes', authenticateToken, authorizeAdmin, adminController.getClasses);
+router.put('/update-class/:id', authenticateToken, authorizeAdmin, adminController.updateClass);
+router.delete('/delete-class/:id', authenticateToken, authorizeAdmin, adminController.deleteClass);
 
-// //Subject operations by admin
-// router.post('/create-subject', authenticateToken, authorizeAdmin, adminController.createSubject);
-// router.get('/get-subjects', authenticateToken, authorizeAdmin, adminController.getSubjects);
-// router.put('/update-subject/:id', authenticateToken, authorizeAdmin, adminController.updateSubject);
-// router.delete('/delete-subject/:id', authenticateToken, authorizeAdmin, adminController.deleteSubject);
+//Subject operations by admin
+router.post('/create-subject', authenticateToken, authorizeAdmin, adminController.createSubject);
+router.get('/get-subjects', authenticateToken, authorizeAdmin, adminController.getSubjects);
+router.put('/update-subject/:id', authenticateToken, authorizeAdmin, adminController.updateSubject);
+router.delete('/delete-subject/:id', authenticateToken, authorizeAdmin, adminController.deleteSubject);
 
 module.exports = router;
